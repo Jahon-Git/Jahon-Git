@@ -1,57 +1,23 @@
 <div align="center">
-<img src="assets/header.svg?v=4" alt="JAHON Digital Architect" width="100%" />
-<br /><br />
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3200&pause=1200&color=00F0FF&center=true&vCenter=true&width=700&lines=SYSTEM%20ONLINE%20%2F%2F%20JAHON%3BDigital%20Architect%3BBuilding%20the%20future_%3BKeep%20calm%20and%20ship%20code" alt="typing" />
-</div>
 
----
+<img src="https://images.pexels.com/photos/20434858/pexels-photo-20434858.jpeg?auto=compress&cs=tinysrgb&w=1400&q=85" alt="JAHON" width="100%" />
 
-<div align="center">
+<br/>
 
-## ◈ SYSTEM PROFILE
-
-<img src="https://img.shields.io/badge/ID-JAHON-00f0ff?style=for-the-badge&logo=github" alt="id" />
-<img src="https://img.shields.io/badge/ROLE-Digital%20Architect-7b6bff?style=for-the-badge&logo=code" alt="role" />
-
-<sub>◉ ONLINE · 持续在线</sub>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1200&color=00F0FF&center=true&vCenter=true&width=600&lines=Developer%3BDesigner%3BCreator%3BCurious%20mind" alt="typing" />
 
 </div>
 
-> ◈ **Hello, world.** 这里是 **JAHON** 的数字终端。  
-> 把逻辑写成艺术，把想法编译成现实。  
-> 持续进化中 —— 在 0 与 1 之间构建未来。
-
-<details>
-<summary>◈ 解码更多 · DECODE MORE</summary>
-
-- ▸ **Focus**：前端工程 · 系统架构 · 自动化
-- ▸ **Fuel**：咖啡因 + 深夜的一次提交
-- ▸ **Protocol**：白天思考，夜晚创造
-- ▸ **Motto**：Everything is a system. Master it.
-- ▸ **Mission**：把这片数字空间打造成可靠的作品集
-
-</details>
-
----
+<br/>
 
 <div align="center">
 
-## ◈ TECH STACK
+# JAHON
 
-<sub>持续升级中 · always compiling</sub>
+**Developer · Designer · Creator**
 
-<br /><br />
-
-<img src="https://skillicons.dev/icons?i=js,ts,react,vue,python,html,css,node,git,github,vscode,tailwind&theme=dark&perline=7" alt="tech stack" />
-
-<br /><br />
-
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="js" />
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="ts" />
-<img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="react" />
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="python" />
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="node" />
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="git" />
+I build things for the web and care about the details.
+Clean code, thoughtful design, and relentless curiosity.
 
 </div>
 
@@ -59,36 +25,13 @@
 
 <div align="center">
 
-## ◈ SYSTEM TELEMETRY
+## ◈ What I Do
 
-<img src="https://github-readme-stats.vercel.app/api?username=Jahon-Git&show_icons=true&include_all_commits=true&locale=cn&card_width=460&custom_title=SYSTEM%20TELEMETRY&bg_color=0a0e1a&title_color=00f0ff&text_color=c8d4e8&icon_color=7b6bff&border_color=1f2a44&ring_color=00f0ff&hide_border=false" alt="github stats" />
-
-<br /><br />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jahon-Git&layout=compact&langs_count=7&card_width=460&custom_title=TECH%20DISTRIBUTION&bg_color=0a0e1a&title_color=00f0ff&text_color=c8d4e8&icon_color=7b6bff&border_color=1f2a44&ring_color=00f0ff&hide_border=false" alt="top languages" />
-
-<br /><br />
-
-<img src="https://streak-stats.demolab.com/?user=Jahon-Git&theme=tokyonight&hide_border=false" alt="contribution streak" />
-
-<br /><br />
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Jahon-Git&theme=tokyonight" alt="profile summary" width="460" />
-
-</div>
-
----
-
-<div align="center">
-
-## ◈ INTERFACES
-
-| MODULE | SIGNAL |
+| | |
 | :---: | :---: |
-| Engineering | Clean Code · Scalable Systems · DevOps |
-| Design | UI/UX · Design Systems · Motion |
-| Data | Python · Automation · Analytics |
-| Explore | Open Source · New Protocols |
+| ⌘ **Engineering** | Clean code, scalable systems, tooling |
+| ◈ **Design** | Interfaces, motion, design systems |
+| ◎ **Explore** | Open source, experiments, new ideas |
 
 </div>
 
@@ -96,30 +39,37 @@
 
 <div align="center">
 
-## ◈ ESTABLISH CONNECTION
+## ◈ Stack
+
+<img src="https://skillicons.dev/icons?i=js,ts,react,vue,python,html,css,node,git,github&theme=dark&perline=5" alt="stack" />
+
+</div>
+
+---
+
+<div align="center">
+
+## ◈ Activity
+
+<img src="https://github-readme-stats.vercel.app/api?username=Jahon-Git&show_icons=true&include_all_commits=true&card_width=440&custom_title=Activity&bg_color=0a0e1a&title_color=00f0ff&text_color=c8d4e8&icon_color=7b6bff&border_color=1f2a44&ring_color=00f0ff&hide_border=false" alt="stats" />
+
+<br/><br/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jahon-Git&layout=compact&langs_count=7&card_width=440&custom_title=Top%20Languages&bg_color=0a0e1a&title_color=00f0ff&text_color=c8d4e8&icon_color=7b6bff&border_color=1f2a44&ring_color=00f0ff&hide_border=false" alt="languages" />
+
+</div>
+
+---
+
+<div align="center">
+
+## ◈ Get in Touch
 
 <a href="https://github.com/Jahon-Git"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://github.com/Jahon-Git/issues"><img src="https://img.shields.io/badge/Issues-Open%20Channel-00f0ff?style=for-the-badge&logo=github" alt="Issues" /></a>
-<a href="mailto:hello@example.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-ff2d95?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="mailto:hello@example.com"><img src="https://img.shields.io/badge/Email-Contact-ff2d95?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
-<br /><br />
+<br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=Jahon-Git&label=SYSTEM%20VIEWS&color=00f0ff&style=for-the-badge" alt="system views" />
-
-<br /><br />
-
-<sub>End of transmission · Thanks for scrolling</sub>
-
-<br />
-
-<img src="https://img.shields.io/badge/POWERED%20BY-CURIOSITY-00f0ff?style=for-the-badge" alt="powered by" />
+<sub>Thanks for stopping by.</sub>
 
 </div>
-
-<!--
-  CUSTOM GUIDE:
-  1. Header banner: assets/header.svg
-  2. Typing text: edit the lines= parameter in the typing URL above
-  3. Tech icons: edit the i= list in the skillicons URL
-  4. Contact: replace the links in the ESTABLISH CONNECTION section
--->
