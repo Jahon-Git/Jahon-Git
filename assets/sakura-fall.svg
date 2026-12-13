@@ -1,263 +1,35 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500">
-  <g><g opacity="0.9">
-    <g transform="translate(588,-20) scale(0.72)">
-      <g>
-        <path d="M0,-9 C4,-6 6,-2 0,9 C-6,-2 -4,-6 0,-9 Z" fill="#ff9ec4"/>
-        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="5.5s" repeatCount="indefinite"/>
-      </g>
-      <animateTransform attributeName="transform" type="translate" additive="sum"
-        values="588,-20; 639,150; 537,320; 639,500"
-        keyTimes="0;0.33;0.66;1" dur="7.9s" begin="-6.7s" repeatCount="indefinite"/>
-    </g>
-  </g><g opacity="0.9">
-    <g transform="translate(608,-20) scale(1.03)">
-      <g>
-        <path d="M0,-9 C4,-6 6,-2 0,9 C-6,-2 -4,-6 0,-9 Z" fill="#ffb7d5"/>
-        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="9.8s" repeatCount="indefinite"/>
-      </g>
-      <animateTransform attributeName="transform" type="translate" additive="sum"
-        values="608,-20; 657,150; 559,320; 657,500"
-        keyTimes="0;0.33;0.66;1" dur="14s" begin="-0.9s" repeatCount="indefinite"/>
-    </g>
-  </g><g opacity="0.9">
-    <g transform="translate(341,-20) scale(0.57)">
-      <g>
-        <path d="M0,-9 C4,-6 6,-2 0,9 C-6,-2 -4,-6 0,-9 Z" fill="#ffc9de"/>
-        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="8.6s" repeatCount="indefinite"/>
-      </g>
-      <animateTransform attributeName="transform" type="translate" additive="sum"
-        values="341,-20; 396,150; 286,320; 396,500"
-        keyTimes="0;0.33;0.66;1" dur="12.3s" begin="-9.4s" repeatCount="indefinite"/>
-    </g>
-  </g><g opacity="0.9">
-    <g transform="translate(282,-20) scale(1)">
-      <g>
-        <path d="M0,-9 C4,-6 6,-2 0,9 C-6,-2 -4,-6 0,-9 Z" fill="#ff8fbe"/>
-        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="5.8s" repeatCount="indefinite"/>
-      </g>
-      <animateTransform attributeName="transform" type="translate" additive="sum"
-        values="282,-20; 336,150; 228,320; 336,500"
-        keyTimes="0;0.33;0.66;1" dur="8.3s" begin="-8.1s" repeatCount="indefinite"/>
-    </g>
-  </g><g opacity="0.9">
-    <g transform="translate(211,-20) scale(1.37)">
-      <g>
-        <path d="M0,-9 C4,-6 6,-2 0,9 C-6,-2 -4,-6 0,-9 Z" fill="#ffd1e4"/>
-        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="10.1s" repeatCount="indefinite"/>
-      </g>
-      <animateTransform attributeName="transform" type="translate" additive="sum"
-        values="211,-20; 239,150; 183,320; 239,500"
-        keyTimes="0;0.33;0.66;1" dur="14.5s" begin="-0.6s" repeatCount="indefinite"/>
-    </g>
-  </g><g opacity="0.9">
-    <g transform="translate(533,-20) scale(0.88)">
-      <g>
-        <path d="M0,-9 C4,-6 6,-2 0,9 C-6,-2 -4,-6 0,-9 Z" fill="#ff9ec4"/>
-        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="5.9s" repeatCount="indefinite"/>
-      </g>
-      <animateTransform attributeName="transform" type="translate" additive="sum"
-        values="533,-20; 592,150; 474,320; 592,500"
-        keyTimes="0;0.33;0.66;1" dur="8.5s" begin="-11.5s" repeatCount="indefinite"/>
-    </g>
-  </g><g opacity="0.9">
-    <g transform="translate(806,-20) scale(1.39)">
-      <g>
-        <path d="M0,-9 C4,-6 6,-2 0,9 C-6,-2 -4,-6 0,-9 Z" fill="#ffb7d5"/>
-        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="5.9s" repeatCount="indefinite"/>
-      </g>
-      <animateTransform attributeName="transform" type="translate" additive="sum"
-        values="806,-20; 857,150; 755,320; 857,500"
-        keyTimes="0;0.33;0.66;1" dur="8.4s" begin="-3.4s" repeatCount="indefinite"/>
-    </g>
-  </g><g opacity="0.9">
-    <g transform="translate(279,-20) scale(0.64)">
-      <g>
-        <path d="M0,-9 C4,-6 6,-2 0,9 C-6,-2 -4,-6 0,-9 Z" fill="#ffc9de"/>
-        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="6.7s" repeatCount="indefinite"/>
-      </g>
-      <animateTransform attributeName="transform" type="translate" additive="sum"
-        values="279,-20; 353,150; 205,320; 353,500"
-        keyTimes="0;0.33;0.66;1" dur="9.6s" begin="-6.6s" repeatCount="indefinite"/>
-    </g>
-  </g><g opacity="0.9">
-    <g transform="translate(422,-20) scale(1.33)">
-      <g>
-        <path d="M0,-9 C4,-6 6,-2 0,9 C-6,-2 -4,-6 0,-9 Z" fill="#ff8fbe"/>
-        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="5.3s" repeatCount="indefinite"/>
-      </g>
-      <animateTransform attributeName="transform" type="translate" additive="sum"
-        values="422,-20; 459,150; 385,320; 459,500"
-        keyTimes="0;0.33;0.66;1" dur="7.6s" begin="-4.2s" repeatCount="indefinite"/>
-    </g>
-  </g><g opacity="0.9">
-    <g transform="translate(1061,-20) scale(1.04)">
-      <g>
-        <path d="M0,-9 C4,-6 6,-2 0,9 C-6,-2 -4,-6 0,-9 Z" fill="#ffd1e4"/>
-        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="6.2s" repeatCount="indefinite"/>
-      </g>
-      <animateTransform attributeName="transform" type="translate" additive="sum"
-        values="1061,-20; 1109,150; 1013,320; 1109,500"
-        keyTimes="0;0.33;0.66;1" dur="8.9s" begin="-5.6s" repeatCount="indefinite"/>
-    </g>
-  </g><g opacity="0.9">
-    <g transform="translate(911,-20) scale(0.7)">
-      <g>
-        <path d="M0,-9 C4,-6 6,-2 0,9 C-6,-2 -4,-6 0,-9 Z" fill="#ff9ec4"/>
-        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="5.7s" repeatCount="indefinite"/>
-      </g>
-      <animateTransform attributeName="transform" type="translate" additive="sum"
-        values="911,-20; 963,150; 859,320; 963,500"
-        keyTimes="0;0.33;0.66;1" dur="8.1s" begin="-7.8s" repeatCount="indefinite"/>
-    </g>
-  </g><g opacity="0.9">
-    <g transform="translate(108,-20) scale(1.11)">
-      <g>
-        <path d="M0,-9 C4,-6 6,-2 0,9 C-6,-2 -4,-6 0,-9 Z" fill="#ffb7d5"/>
-        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="7.2s" repeatCount="indefinite"/>
-      </g>
-      <animateTransform attributeName="transform" type="translate" additive="sum"
-        values="108,-20; 173,150; 43,320; 173,500"
-        keyTimes="0;0.33;0.66;1" dur="10.3s" begin="-0.6s" repeatCount="indefinite"/>
-    </g>
-  </g><g opacity="0.9">
-    <g transform="translate(1146,-20) scale(0.95)">
-      <g>
-        <path d="M0,-9 C4,-6 6,-2 0,9 C-6,-2 -4,-6 0,-9 Z" fill="#ffc9de"/>
-        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="7.3s" repeatCount="indefinite"/>
-      </g>
-      <animateTransform attributeName="transform" type="translate" additive="sum"
-        values="1146,-20; 1197,150; 1095,320; 1197,500"
-        keyTimes="0;0.33;0.66;1" dur="10.5s" begin="-3.9s" repeatCount="indefinite"/>
-    </g>
-  </g><g opacity="0.9">
-    <g transform="translate(1006,-20) scale(0.74)">
-      <g>
-        <path d="M0,-9 C4,-6 6,-2 0,9 C-6,-2 -4,-6 0,-9 Z" fill="#ff8fbe"/>
-        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="7.3s" repeatCount="indefinite"/>
-      </g>
-      <animateTransform attributeName="transform" type="translate" additive="sum"
-        values="1006,-20; 1043,150; 969,320; 1043,500"
-        keyTimes="0;0.33;0.66;1" dur="10.5s" begin="-5.4s" repeatCount="indefinite"/>
-    </g>
-  </g><g opacity="0.9">
-    <g transform="translate(892,-20) scale(1.19)">
-      <g>
-        <path d="M0,-9 C4,-6 6,-2 0,9 C-6,-2 -4,-6 0,-9 Z" fill="#ffd1e4"/>
-        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="6.4s" repeatCount="indefinite"/>
-      </g>
-      <animateTransform attributeName="transform" type="translate" additive="sum"
-        values="892,-20; 972,150; 812,320; 972,500"
-        keyTimes="0;0.33;0.66;1" dur="9.2s" begin="-1.6s" repeatCount="indefinite"/>
-    </g>
-  </g><g opacity="0.9">
-    <g transform="translate(1162,-20) scale(1.17)">
-      <g>
-        <path d="M0,-9 C4,-6 6,-2 0,9 C-6,-2 -4,-6 0,-9 Z" fill="#ff9ec4"/>
-        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="9.7s" repeatCount="indefinite"/>
-      </g>
-      <animateTransform attributeName="transform" type="translate" additive="sum"
-        values="1162,-20; 1227,150; 1097,320; 1227,500"
-        keyTimes="0;0.33;0.66;1" dur="13.9s" begin="-11.1s" repeatCount="indefinite"/>
-    </g>
-  </g><g opacity="0.9">
-    <g transform="translate(665,-20) scale(0.82)">
-      <g>
-        <path d="M0,-9 C4,-6 6,-2 0,9 C-6,-2 -4,-6 0,-9 Z" fill="#ffb7d5"/>
-        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="6.7s" repeatCount="indefinite"/>
-      </g>
-      <animateTransform attributeName="transform" type="translate" additive="sum"
-        values="665,-20; 700,150; 630,320; 700,500"
-        keyTimes="0;0.33;0.66;1" dur="9.6s" begin="-0.3s" repeatCount="indefinite"/>
-    </g>
-  </g><g opacity="0.9">
-    <g transform="translate(472,-20) scale(0.74)">
-      <g>
-        <path d="M0,-9 C4,-6 6,-2 0,9 C-6,-2 -4,-6 0,-9 Z" fill="#ffc9de"/>
-        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="9.0s" repeatCount="indefinite"/>
-      </g>
-      <animateTransform attributeName="transform" type="translate" additive="sum"
-        values="472,-20; 559,150; 385,320; 559,500"
-        keyTimes="0;0.33;0.66;1" dur="12.9s" begin="-8.2s" repeatCount="indefinite"/>
-    </g>
-  </g><g opacity="0.9">
-    <g transform="translate(8,-20) scale(0.9)">
-      <g>
-        <path d="M0,-9 C4,-6 6,-2 0,9 C-6,-2 -4,-6 0,-9 Z" fill="#ff8fbe"/>
-        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="8.2s" repeatCount="indefinite"/>
-      </g>
-      <animateTransform attributeName="transform" type="translate" additive="sum"
-        values="8,-20; 34,150; -18,320; 34,500"
-        keyTimes="0;0.33;0.66;1" dur="11.7s" begin="-4.3s" repeatCount="indefinite"/>
-    </g>
-  </g><g opacity="0.9">
-    <g transform="translate(1189,-20) scale(1.03)">
-      <g>
-        <path d="M0,-9 C4,-6 6,-2 0,9 C-6,-2 -4,-6 0,-9 Z" fill="#ffd1e4"/>
-        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="9.8s" repeatCount="indefinite"/>
-      </g>
-      <animateTransform attributeName="transform" type="translate" additive="sum"
-        values="1189,-20; 1242,150; 1136,320; 1242,500"
-        keyTimes="0;0.33;0.66;1" dur="14s" begin="-5.5s" repeatCount="indefinite"/>
-    </g>
-  </g><g opacity="0.9">
-    <g transform="translate(150,-20) scale(0.74)">
-      <g>
-        <path d="M0,-9 C4,-6 6,-2 0,9 C-6,-2 -4,-6 0,-9 Z" fill="#ff9ec4"/>
-        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="9.9s" repeatCount="indefinite"/>
-      </g>
-      <animateTransform attributeName="transform" type="translate" additive="sum"
-        values="150,-20; 172,150; 128,320; 172,500"
-        keyTimes="0;0.33;0.66;1" dur="14.2s" begin="-9.5s" repeatCount="indefinite"/>
-    </g>
-  </g><g opacity="0.9">
-    <g transform="translate(185,-20) scale(1.09)">
-      <g>
-        <path d="M0,-9 C4,-6 6,-2 0,9 C-6,-2 -4,-6 0,-9 Z" fill="#ffb7d5"/>
-        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="8.8s" repeatCount="indefinite"/>
-      </g>
-      <animateTransform attributeName="transform" type="translate" additive="sum"
-        values="185,-20; 266,150; 104,320; 266,500"
-        keyTimes="0;0.33;0.66;1" dur="12.6s" begin="-8.5s" repeatCount="indefinite"/>
-    </g>
-  </g><g opacity="0.9">
-    <g transform="translate(276,-20) scale(0.53)">
-      <g>
-        <path d="M0,-9 C4,-6 6,-2 0,9 C-6,-2 -4,-6 0,-9 Z" fill="#ffc9de"/>
-        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="5.8s" repeatCount="indefinite"/>
-      </g>
-      <animateTransform attributeName="transform" type="translate" additive="sum"
-        values="276,-20; 302,150; 250,320; 302,500"
-        keyTimes="0;0.33;0.66;1" dur="8.3s" begin="-10s" repeatCount="indefinite"/>
-    </g>
-  </g><g opacity="0.9">
-    <g transform="translate(25,-20) scale(1.26)">
-      <g>
-        <path d="M0,-9 C4,-6 6,-2 0,9 C-6,-2 -4,-6 0,-9 Z" fill="#ff8fbe"/>
-        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="9.5s" repeatCount="indefinite"/>
-      </g>
-      <animateTransform attributeName="transform" type="translate" additive="sum"
-        values="25,-20; 55,150; -5,320; 55,500"
-        keyTimes="0;0.33;0.66;1" dur="13.6s" begin="-6.4s" repeatCount="indefinite"/>
-    </g>
-  </g><g opacity="0.9">
-    <g transform="translate(593,-20) scale(0.94)">
-      <g>
-        <path d="M0,-9 C4,-6 6,-2 0,9 C-6,-2 -4,-6 0,-9 Z" fill="#ffd1e4"/>
-        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="6.4s" repeatCount="indefinite"/>
-      </g>
-      <animateTransform attributeName="transform" type="translate" additive="sum"
-        values="593,-20; 617,150; 569,320; 617,500"
-        keyTimes="0;0.33;0.66;1" dur="9.2s" begin="-0.6s" repeatCount="indefinite"/>
-    </g>
-  </g><g opacity="0.9">
-    <g transform="translate(427,-20) scale(1.21)">
-      <g>
-        <path d="M0,-9 C4,-6 6,-2 0,9 C-6,-2 -4,-6 0,-9 Z" fill="#ff9ec4"/>
-        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="6.6s" repeatCount="indefinite"/>
-      </g>
-      <animateTransform attributeName="transform" type="translate" additive="sum"
-        values="427,-20; 457,150; 397,320; 457,500"
-        keyTimes="0;0.33;0.66;1" dur="9.4s" begin="-2.8s" repeatCount="indefinite"/>
-    </g>
-  </g></g>
+  <g><rect x="0" y="-60" width="1.5" height="30" fill="#00f0ff" opacity="0.7">
+    <animate attributeName="y" from="-60" to="560" dur="3.0s" begin="-0.0s" repeatCount="indefinite"/>
+  </rect><rect x="80" y="-60" width="1.5" height="48" fill="#7b6bff" opacity="0.7">
+    <animate attributeName="y" from="-60" to="560" dur="3.6s" begin="-0.7s" repeatCount="indefinite"/>
+  </rect><rect x="160" y="-60" width="1.5" height="66" fill="#ff2d95" opacity="0.7">
+    <animate attributeName="y" from="-60" to="560" dur="4.2s" begin="-1.4s" repeatCount="indefinite"/>
+  </rect><rect x="240" y="-60" width="1.5" height="84" fill="#00f0ff" opacity="0.7">
+    <animate attributeName="y" from="-60" to="560" dur="4.8s" begin="-2.1s" repeatCount="indefinite"/>
+  </rect><rect x="320" y="-60" width="1.5" height="30" fill="#7b6bff" opacity="0.7">
+    <animate attributeName="y" from="-60" to="560" dur="5.4s" begin="-2.8s" repeatCount="indefinite"/>
+  </rect><rect x="400" y="-60" width="1.5" height="48" fill="#ff2d95" opacity="0.7">
+    <animate attributeName="y" from="-60" to="560" dur="3.0s" begin="-3.5s" repeatCount="indefinite"/>
+  </rect><rect x="480" y="-60" width="1.5" height="66" fill="#00f0ff" opacity="0.7">
+    <animate attributeName="y" from="-60" to="560" dur="3.6s" begin="-4.2s" repeatCount="indefinite"/>
+  </rect><rect x="560" y="-60" width="1.5" height="84" fill="#7b6bff" opacity="0.7">
+    <animate attributeName="y" from="-60" to="560" dur="4.2s" begin="-4.9s" repeatCount="indefinite"/>
+  </rect><rect x="640" y="-60" width="1.5" height="30" fill="#ff2d95" opacity="0.7">
+    <animate attributeName="y" from="-60" to="560" dur="4.8s" begin="-5.6s" repeatCount="indefinite"/>
+  </rect><rect x="720" y="-60" width="1.5" height="48" fill="#00f0ff" opacity="0.7">
+    <animate attributeName="y" from="-60" to="560" dur="5.4s" begin="-6.3s" repeatCount="indefinite"/>
+  </rect><rect x="800" y="-60" width="1.5" height="66" fill="#7b6bff" opacity="0.7">
+    <animate attributeName="y" from="-60" to="560" dur="3.0s" begin="-7.0s" repeatCount="indefinite"/>
+  </rect><rect x="880" y="-60" width="1.5" height="84" fill="#ff2d95" opacity="0.7">
+    <animate attributeName="y" from="-60" to="560" dur="3.6s" begin="-7.7s" repeatCount="indefinite"/>
+  </rect><rect x="960" y="-60" width="1.5" height="30" fill="#00f0ff" opacity="0.7">
+    <animate attributeName="y" from="-60" to="560" dur="4.2s" begin="-8.4s" repeatCount="indefinite"/>
+  </rect><rect x="1040" y="-60" width="1.5" height="48" fill="#7b6bff" opacity="0.7">
+    <animate attributeName="y" from="-60" to="560" dur="4.8s" begin="-9.1s" repeatCount="indefinite"/>
+  </rect><rect x="1120" y="-60" width="1.5" height="66" fill="#ff2d95" opacity="0.7">
+    <animate attributeName="y" from="-60" to="560" dur="5.4s" begin="-9.8s" repeatCount="indefinite"/>
+  </rect><rect x="1200" y="-60" width="1.5" height="84" fill="#00f0ff" opacity="0.7">
+    <animate attributeName="y" from="-60" to="560" dur="3.0s" begin="-10.5s" repeatCount="indefinite"/>
+  </rect></g>
 </svg>
