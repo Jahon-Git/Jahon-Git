@@ -1,15 +1,7 @@
 <div align="center">
-
-<img src="assets/header.svg?v=3" alt="JAHON Digital Architect" width="100%" />
-
-<br />
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=1200&color=00F0FF&center=true&vCenter=true&width=760&lines=SYSTEM%20ONLINE%20-%20JAHON%3BDigital%20Architect%3BBuilding%20the%20future%2C%20one%20commit%20at%20a%20time%3BKeep%20calm%20and%20ship%20code" alt="typing" />
-
-<br />
-
-<img src="assets/sakura-fall.svg?v=3" alt="data stream" width="100%" height="150" />
-
+<img src="assets/header.svg?v=4" alt="JAHON Digital Architect" width="100%" />
+<br /><br />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3200&pause=1200&color=00F0FF&center=true&vCenter=true&width=700&lines=SYSTEM%20ONLINE%20%2F%2F%20JAHON%3BDigital%20Architect%3BBuilding%20the%20future_%3BKeep%20calm%20and%20ship%20code" alt="typing" />
 </div>
 
 ---
@@ -18,19 +10,15 @@
 
 ## ◈ SYSTEM PROFILE
 
-</div>
+<img src="https://img.shields.io/badge/ID-JAHON-00f0ff?style=for-the-badge&logo=github" alt="id" />
+<img src="https://img.shields.io/badge/ROLE-Digital%20Architect-7b6bff?style=for-the-badge&logo=code" alt="role" />
+<img src="https://img.shields.io/badge/STATUS-ONLINE-ff2d95?style=for-the-badge&logo=wifi" alt="status" />
 
-<table>
-<tr>
-<td align="center" width="33%"><img src="https://img.shields.io/badge/ID-JAHON-00f0ff?style=for-the-badge&logo=github" alt="id" /></td>
-<td align="center" width="33%"><img src="https://img.shields.io/badge/ROLE-Digital%20Architect-7b6bff?style=for-the-badge&logo=code" alt="role" /></td>
-<td align="center" width="33%"><img src="https://img.shields.io/badge/STATUS-ONLINE-ff2d95?style=for-the-badge&logo=wifi" alt="status" /></td>
-</tr>
-</table>
+</div>
 
 > ◈ **Hello, world.** 这里是 **JAHON** 的数字终端。  
 > 把逻辑写成艺术，把想法编译成现实。  
-> 持续进化中的架构师 —— 在 0 与 1 之间构建未来。
+> 持续进化中 —— 在 0 与 1 之间构建未来。
 
 <details>
 <summary>◈ 解码更多 · DECODE MORE</summary>
@@ -39,7 +27,7 @@
 - ▸ **Fuel**：咖啡因 + 深夜的一次 git commit
 - ▸ **Protocol**：白天思考，夜晚创造
 - ▸ **Motto**：Everything is a system. Master it.
-- ▸ **Mission**：把 <https://github.com/Jahon-Git> 打造成可靠的数字名片
+- ▸ **Mission**：把这片数字空间打造成可靠的作品集
 
 </details>
 
@@ -51,7 +39,7 @@
 
 <sub>持续升级中 · always compiling</sub>
 
-<br />
+<br /><br />
 
 <img src="https://skillicons.dev/icons?i=js,ts,react,vue,python,html,css,node,git,github,vscode,tailwind&theme=dark&perline=7" alt="tech stack" />
 
@@ -72,22 +60,19 @@
 
 ## ◈ SYSTEM TELEMETRY
 
-</div>
+<img src="https://github-readme-stats.vercel.app/api?username=Jahon-Git&show_icons=true&include_all_commits=true&locale=cn&card_width=460&custom_title=SYSTEM%20TELEMETRY&bg_color=0a0e1a&title_color=00f0ff&text_color=c8d4e8&icon_color=7b6bff&border_color=1f2a44&ring_color=00f0ff&hide_border=false" alt="github stats" />
 
-<table>
-<tr>
-<td align="center" width="50%"><img src="https://github-readme-stats.vercel.app/api?username=Jahon-Git&show_icons=true&include_all_commits=true&locale=cn&card_width=420&custom_title=SYSTEM%20TELEMETRY&bg_color=0a0e1a&title_color=00f0ff&text_color=c8d4e8&icon_color=7b6bff&border_color=1f2a44&ring_color=00f0ff&hide_border=false" alt="GitHub stats" /></td>
-<td align="center" width="50%"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jahon-Git&layout=compact&langs_count=7&card_width=350&custom_title=TECH%20DISTRIBUTION&bg_color=0a0e1a&title_color=00f0ff&text_color=c8d4e8&icon_color=7b6bff&border_color=1f2a44&ring_color=00f0ff&hide_border=false" alt="Top languages" /></td>
-</tr>
-</table>
+<br /><br />
 
-<div align="center">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jahon-Git&layout=compact&langs_count=7&card_width=460&custom_title=TECH%20DISTRIBUTION&bg_color=0a0e1a&title_color=00f0ff&text_color=c8d4e8&icon_color=7b6bff&border_color=1f2a44&ring_color=00f0ff&hide_border=false" alt="top languages" />
+
+<br /><br />
 
 <img src="https://streak-stats.demolab.com/?user=Jahon-Git&theme=tokyonight&hide_border=false" alt="contribution streak" />
 
-<br />
+<br /><br />
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Jahon-Git&theme=tokyonight" alt="profile summary" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Jahon-Git&theme=tokyonight" alt="profile summary" width="460" />
 
 </div>
 
@@ -97,12 +82,12 @@
 
 ## ◈ INTERFACES
 
-| ▸ MODULE | ▸ SIGNAL |
+| MODULE | SIGNAL |
 | :---: | :---: |
-| ⌘ Engineering | Clean Code · Scalable Systems · DevOps |
-| ⌘ Design | UI/UX · Design Systems · Motion |
-| ⌘ Data | Python · Automation · Analytics |
-| ⌘ Explore | Open Source · New Protocols |
+| Engineering | Clean Code · Scalable Systems · DevOps |
+| Design | UI/UX · Design Systems · Motion |
+| Data | Python · Automation · Analytics |
+| Explore | Open Source · New Protocols |
 
 </div>
 
@@ -133,8 +118,7 @@
 <!--
   CUSTOM GUIDE:
   1. Header banner: assets/header.svg
-  2. Data stream: assets/sakura-fall.svg
-  3. Typing text: edit the lines= parameter in the typing URL above
-  4. Tech icons: edit the i= list in the skillicons URL
-  5. Contact: replace the links in the ESTABLISH CONNECTION section
+  2. Typing text: edit the lines= parameter in the typing URL above
+  3. Tech icons: edit the i= list in the skillicons URL
+  4. Contact: replace the links in the ESTABLISH CONNECTION section
 -->
