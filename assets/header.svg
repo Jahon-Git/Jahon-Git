@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff0f7"/>
+      <stop offset="0.5" stop-color="#ffd9ea"/>
+      <stop offset="1" stop-color="#e3e0ff"/>
+    </linearGradient>
+    <linearGradient id="ttl" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff4f93"/>
+      <stop offset="0.5" stop-color="#ff7eb6"/>
+      <stop offset="1" stop-color="#9b6dff"/>
+    </linearGradient>
+    <g id="sakura">
+      <ellipse cx="0" cy="-10" rx="6.5" ry="11" fill="#ff9fc4"/>
+      <ellipse cx="0" cy="-10" rx="6.5" ry="11" fill="#ff9fc4" transform="rotate(72)"/>
+      <ellipse cx="0" cy="-10" rx="6.5" ry="11" fill="#ff9fc4" transform="rotate(144)"/>
+      <ellipse cx="0" cy="-10" rx="6.5" ry="11" fill="#ff9fc4" transform="rotate(216)"/>
+      <ellipse cx="0" cy="-10" rx="6.5" ry="11" fill="#ff9fc4" transform="rotate(288)"/>
+      <circle r="4.5" fill="#fff4fa"/>
+    </g>
+  </defs>
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <g opacity="0.55">
+    <use href="#sakura" transform="translate(90,60) scale(1.1)"/>
+    <use href="#sakura" transform="translate(160,230) scale(0.8)"/>
+    <use href="#sakura" transform="translate(1080,70) scale(1)"/>
+    <use href="#sakura" transform="translate(1010,240) scale(0.7)"/>
+    <use href="#sakura" transform="translate(300,40) scale(0.6)"/>
+    <use href="#sakura" transform="translate(900,30) scale(0.65)"/>
+  </g>
+  <path d="M430 92 L452 34 L500 66 Z" fill="#ff8fbe" stroke="#ff6fa8" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M770 92 L748 34 L700 66 Z" fill="#ff8fbe" stroke="#ff6fa8" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M444 78 L455 48 L474 62 Z" fill="#ffd0e2"/>
+  <path d="M756 78 L745 48 L726 62 Z" fill="#ffd0e2"/>
+  <text x="600" y="165" text-anchor="middle" font-family="'Noto Sans CJK SC','Microsoft YaHei','Hiragino Sans',sans-serif" font-size="58" font-weight="700" fill="url(#ttl)" stroke="#ffffff" stroke-width="2" paint-order="stroke">Jahon の 小屋</text>
+  <text x="600" y="215" text-anchor="middle" font-family="'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="22" fill="#8a6a86">✦ 欢迎光临我的次元小天地 ~ Welcome to my world ✦</text>
+  <path d="M0 268 Q150 292 300 268 T600 268 T900 268 T1200 268 L1200 300 L0 300 Z" fill="#ffc8e0" opacity="0.7"/>
+  <path d="M0 282 Q150 260 300 282 T600 282 T900 282 T1200 282 L1200 300 L0 300 Z" fill="#ffdcec"/>
+</svg>
