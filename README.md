@@ -18,9 +18,9 @@
 
 ## 🌸 关于我 · About Me
 
-<img src="https://img.shields.io/badge/昵称-Nahida%20的%20搬运工-ff69b4?style=for-the-badge&logo=github" alt="nickname" />
+<img src="https://img.shields.io/badge/昵称-Jahon%20%E9%85%B1-ff69b4?style=for-the-badge&logo=github" alt="nickname" />
 <img src="https://img.shields.io/badge/身份-Excited%20Coder-ff8fc8?style=for-the-badge&logo=code" alt="role" />
-<img src="https://img.shields.io/badge/地点-%F0%9F%8C%8D%20二次元-ffb6d5?style=for-the-badge" alt="location" />
+<img src="https://img.shields.io/badge/地点-%F0%9F%8C%8D%20%E4%BA%8C%E6%AC%A1%E5%85%83-ffb6d5?style=for-the-badge" alt="location" />
 
 </div>
 
