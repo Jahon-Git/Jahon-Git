@@ -12,7 +12,8 @@
 
 <img src="https://img.shields.io/badge/ID-JAHON-00f0ff?style=for-the-badge&logo=github" alt="id" />
 <img src="https://img.shields.io/badge/ROLE-Digital%20Architect-7b6bff?style=for-the-badge&logo=code" alt="role" />
-<img src="https://img.shields.io/badge/on%20air-active-ff2d95?style=for-the-badge&logo=wifi" alt="status" />
+
+<sub>◉ ONLINE · 持续在线</sub>
 
 </div>
 
@@ -24,7 +25,7 @@
 <summary>◈ 解码更多 · DECODE MORE</summary>
 
 - ▸ **Focus**：前端工程 · 系统架构 · 自动化
-- ▸ **Fuel**：咖啡因 + 深夜的一次 git commit
+- ▸ **Fuel**：咖啡因 + 深夜的一次提交
 - ▸ **Protocol**：白天思考，夜晚创造
 - ▸ **Motto**：Everything is a system. Master it.
 - ▸ **Mission**：把这片数字空间打造成可靠的作品集
