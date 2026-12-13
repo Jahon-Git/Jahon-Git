@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://images.pexels.com/photos/8107907/pexels-photo-8107907.jpeg?auto=compress&cs=tinysrgb&w=1400&q=85" alt="JAHON" width="100%" />
+<img src="https://images.pexels.com/photos/8107907/pexels-photo-8107907.jpeg?auto=compress&cs=tinysrgb&w=1400&q=85" alt="JAHON" height="360" />
 
 <br/>
 
