@@ -1,14 +1,14 @@
 <div align="center">
 
-<img src="assets/header.svg" alt="JAHON // Digital Architect" width="100%" />
+<img src="assets/header.svg?v=3" alt="JAHON Digital Architect" width="100%" />
 
 <br />
 
-<img src="https://readme-typing-svg.demolab.com?font=Courier+New&weight=bold&size=22&duration=3000&pause=1000&color=00F0FF&center=true&vCenter=true&width=760&lines=SYSTEM.ONLINE%20%2F%2F%20JAHON%3BDigital%20Architect%20%C2%B7%20%E6%95%B0%E5%AD%97%E6%9E%B6%E6%9E%84%E5%B8%88%3BBuilding%20the%20future%2C%20one%20commit%20at%20a%20time_%3BKeep%20calm%20and%20ship%20code." alt="typing" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=1200&color=00F0FF&center=true&vCenter=true&width=760&lines=SYSTEM%20ONLINE%20-%20JAHON%3BDigital%20Architect%3BBuilding%20the%20future%2C%20one%20commit%20at%20a%20time%3BKeep%20calm%20and%20ship%20code" alt="typing" />
 
 <br />
 
-<img src="assets/sakura-fall.svg" alt="data stream" width="100%" height="150" />
+<img src="assets/sakura-fall.svg?v=3" alt="data stream" width="100%" height="150" />
 
 </div>
 
@@ -24,22 +24,22 @@
 <tr>
 <td align="center" width="33%"><img src="https://img.shields.io/badge/ID-JAHON-00f0ff?style=for-the-badge&logo=github" alt="id" /></td>
 <td align="center" width="33%"><img src="https://img.shields.io/badge/ROLE-Digital%20Architect-7b6bff?style=for-the-badge&logo=code" alt="role" /></td>
-<td align="center" width="33%"><img src="https://img.shields.io/badge/STATUS-Online-ff2d95?style=for-the-badge&logo=dotnet" alt="status" /></td>
+<td align="center" width="33%"><img src="https://img.shields.io/badge/STATUS-ONLINE-ff2d95?style=for-the-badge&logo=wifi" alt="status" /></td>
 </tr>
 </table>
 
 > ◈ **Hello, world.** 这里是 **JAHON** 的数字终端。  
 > 把逻辑写成艺术，把想法编译成现实。  
-> 持续进化中的数字架构师 —— 在 0 与 1 之间构建未来。
+> 持续进化中的架构师 —— 在 0 与 1 之间构建未来。
 
 <details>
 <summary>◈ 解码更多 · DECODE MORE</summary>
 
-- ▸ ** Focus**：前端工程 · 系统架构 · 自动化
-- ▸ ** Fuel**：咖啡因 + 深夜的一次 git commit
-- ▸ ** Protocol**：白天思考，夜晚创造
-- ▸ ** Motto**：*「Everything is a system. Master it.」*
-- ▸ ** Mission**：把 <https://github.com/Jahon-Git> 打造成可靠的数字名片
+- ▸ **Focus**：前端工程 · 系统架构 · 自动化
+- ▸ **Fuel**：咖啡因 + 深夜的一次 git commit
+- ▸ **Protocol**：白天思考，夜晚创造
+- ▸ **Motto**：Everything is a system. Master it.
+- ▸ **Mission**：把 <https://github.com/Jahon-Git> 打造成可靠的数字名片
 
 </details>
 
@@ -114,7 +114,7 @@
 
 <a href="https://github.com/Jahon-Git"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 <a href="https://github.com/Jahon-Git/issues"><img src="https://img.shields.io/badge/Issues-Open%20Channel-00f0ff?style=for-the-badge&logo=github" alt="Issues" /></a>
-<a href="mailto:hello@example.com"><img src="https://img.shields.io/badge/Email-Connect-7b6bff?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="mailto:hello@example.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-ff2d95?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 <br /><br />
 
@@ -122,7 +122,7 @@
 
 <br /><br />
 
-<sub>◇ End of transmission · Thanks for scrolling ◇</sub>
+<sub>End of transmission · Thanks for scrolling</sub>
 
 <br />
 
@@ -133,7 +133,7 @@
 <!--
   CUSTOM GUIDE:
   1. Header banner: assets/header.svg
-  2. Data stream: assets/sakura-fall.svg (SVG animation)
+  2. Data stream: assets/sakura-fall.svg
   3. Typing text: edit the lines= parameter in the typing URL above
   4. Tech icons: edit the i= list in the skillicons URL
   5. Contact: replace the links in the ESTABLISH CONNECTION section
