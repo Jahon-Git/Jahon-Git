@@ -2,19 +2,19 @@
 
 <img src="https://images.pexels.com/photos/8107907/pexels-photo-8107907.jpeg?auto=compress&cs=tinysrgb&w=1400&q=85" alt="JAHON" height="360" />
 
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1200&color=00F0FF&center=true&vCenter=true&width=600&lines=Developer%3BDesigner%3BCreator%3BCurious%20mind" alt="typing" />
-
 </div>
-
-<br/>
 
 <div align="center">
 
 # JAHON
 
 **Developer · Designer · Creator**
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=1200&color=00F0FF&center=true&vCenter=true&width=560&lines=Building%20things%20for%20the%20web%3BCrafting%20clean%20interfaces%3BAlways%20learning%2C%20always%20shipping" alt="typing" />
+
+<br/>
 
 I build things for the web and care about the details.
 Clean code, thoughtful design, and relentless curiosity.
