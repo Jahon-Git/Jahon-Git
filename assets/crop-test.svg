@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="460" viewBox="0 0 1280 460">
+  <defs><clipPath id="c"><rect width="1280" height="460"/></clipPath></defs>
+  <image href="https://images.pexels.com/photos/20434858/pexels-photo-20434858.jpeg?auto=compress&cs=tinysrgb&w=1600&q=85"
+         x="-120" y="-380" width="1520" height="2280" preserveAspectRatio="xMidYMid slice" clip-path="url(#c)"/>
+</svg>
