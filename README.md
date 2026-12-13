@@ -12,7 +12,7 @@
 
 <img src="https://img.shields.io/badge/ID-JAHON-00f0ff?style=for-the-badge&logo=github" alt="id" />
 <img src="https://img.shields.io/badge/ROLE-Digital%20Architect-7b6bff?style=for-the-badge&logo=code" alt="role" />
-<img src="https://img.shields.io/badge/STATUS-ONLINE-ff2d95?style=for-the-badge&logo=wifi" alt="status" />
+<img src="https://img.shields.io/badge/on%20air-active-ff2d95?style=for-the-badge&logo=wifi" alt="status" />
 
 </div>
 
